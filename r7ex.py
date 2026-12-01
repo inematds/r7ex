@@ -519,7 +519,7 @@ def cmd_plano(pasta):
         # reserva declarada. A ficha vai anexada ao pedido (texto puro, serve para Claude ou Codex).
         # R7X_CRITICO=codex (VPS só com Codex, 25/10/2026) continua valendo: põe o Codex primeiro.
         from ia_motor import executar, CotaEsgotada
-        pedido = (R / "producao/critico-plano.md").read_text() + orcamento_fala(f)
+        pedido = (R / "producao/critico-plano.md").read_text() + orcamento_fala(f) + banco_chamadas()
         regra = Path.home() / "projetos/inema-design/regras/chamada.md"
         anexos = [p / "ficha.yaml"] + ([regra] if regra.is_file() else [])
         try:
@@ -834,6 +834,17 @@ def main(a):
     else:
         sys.exit(__doc__)
 
+
+
+def banco_chamadas():
+    """Nei, 01/12/2026 (trava 1): o crítico lê o banco de chamadas (Regra da manchete, aprovadas e reprovadas)."""
+    b = Path.home() / "projetos/inema-design/regras/banco-chamadas.md"
+    if not b.exists():
+        return ""
+    return ("\n\nBANCO DE CHAMADAS DO NEI (o gosto dele). A manchete do quadro 0 tem de passar na 'Regra da manchete': "
+            "produto ou ator com nome + o que faz com a pessoa, entendida por um leigo em 1 s, sem metáfora "
+            "('rachadura', 'no escuro'). Manchete parecida com uma reprovada = gancho com nota ≤ 6 e bloqueio.\n"
+            + b.read_text()[:9000])
 
 if __name__ == "__main__":
     main(sys.argv[1:])
