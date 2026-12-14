@@ -98,6 +98,8 @@ def montar(pasta, ficha, falas):
             src, selo, zoom = "capa/abertura-desce.png", None, .03
         elif p.get("print"):
             src, selo, zoom = f"prints/p{i + 1}-c.png", p["print"].get("selo") or "print da página", .04
+        elif p.get("clipe"):                             # trecho de vídeo em movimento (1.14.9)
+            src, selo, zoom = f"clipes/p{i + 1}/0001.jpg", p["clipe"].get("selo"), 0
         elif p.get("logos"):                             # D13: produto citado = cartão com o logo real (20/10/2026)
             src, selo, zoom = f"capa/p{i + 1}.png", None, .05
         elif p.get("diagrama"):                          # diagrama animado (19/10/2026): fundo limpo, o motor desenha por cima
@@ -134,6 +136,12 @@ def montar(pasta, ficha, falas):
             d["escurece"] = "foto"                        # ilustração: faixa de baixo + brilho/saturação menores
         if selo:
             d["selo"] = selo
+        if i > 0 and p.get("clipe"):
+            qs = sorted((pasta / f"clipes/p{i + 1}").glob("*.jpg"))
+            d["clipe"] = {"fps": 30, "quadros": [f"clipes/p{i + 1}/{q.name}" for q in qs]}
+            d["escurece"] = "base"
+            if len(qs) / 30 < b - a - .4:
+                print(f"[r7ex] aviso parte {i + 1}: clipe de {len(qs) / 30:.1f} s para {b - a:.1f} s de tela; o último quadro fica parado")
         telas.append(d)
 
     # D14 (Nei, 20/10/2026): embaixo só UMA coisa (título, número ou logo); a lista sobe para cima da imagem.

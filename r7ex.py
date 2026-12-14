@@ -31,7 +31,7 @@ R = Path(__file__).resolve().parent
 sys.path.insert(0, str(R))
 from r7ex import cena as CENA, pecas, retempo as RT, ritmo as RITMO  # noqa: E402
 
-VERSAO = "1.12.9"   # semver do r7ex (1.12.9 = D32: ganchos fim_da_perda e autoridade; quem já sabe do assunto não ouve a dor descrita, 27/11; 1.11.9 = D29: aprovado fica aprovado, teto de 3 rodadas com saída marcada, histórico do crítico, 18/11; 1.10.9 = parte com imagem "foto real: …" ganha selo "foto real", não "ilustração", 18/11; 1.10.8 = pedido de imagem: salvar sem redimensionar (prova da capa), 18/11; 1.10.7 = D26 fluência: fala sem esticar nem congelar, teto 900 (objetivo 620), fecho em fila, diagrama grande, conferir_montagem no revisar, 17/11; 1.9.7 = nunca calmo D25: plano.posicao, abertura morna reprova, abertura.layout cheia + teste do leigo na capa, 17/11; 1.8.7 = capa: manchete 6–24% e cena 24–41%, acima do rosto, 17/11; 1.8.6 = capa chocante do Codex com prova e trava no render, 17/11; 1.7.6 = ia_motor cota ver|liberar, 17/11; 1.7.5 = crítico pelo ia.yaml + trava de cota, 17/11; 1.5.4 = Retenção: gancho.referencias (aviso) + CTA de pertencimento antes da pergunta, 13/11; 1.4.4 = chamada D20: ganchos promessa/acusação + CTA sem "me pede o link", 12/11; 1.3.3 = edição com avatar gravado remonta sem exigir prende/nota, 05/11; 1.3.2 = palavra do painel sem rigor; 1.1.0 = fecho segurado + ritmo da fala; 1.2.0 = regras do gancho, quadro 0 + 3 s; 1.3.1 = gancho provocação + entrega, 29/10/2026)
+VERSAO = "1.14.9"   # semver do r7ex (1.14.9 = clipe: trecho de vídeo em movimento numa parte, 14/12; 1.12.9 = D32: ganchos fim_da_perda e autoridade; quem já sabe do assunto não ouve a dor descrita, 27/11; 1.11.9 = D29: aprovado fica aprovado, teto de 3 rodadas com saída marcada, histórico do crítico, 18/11; 1.10.9 = parte com imagem "foto real: …" ganha selo "foto real", não "ilustração", 18/11; 1.10.8 = pedido de imagem: salvar sem redimensionar (prova da capa), 18/11; 1.10.7 = D26 fluência: fala sem esticar nem congelar, teto 900 (objetivo 620), fecho em fila, diagrama grande, conferir_montagem no revisar, 17/11; 1.9.7 = nunca calmo D25: plano.posicao, abertura morna reprova, abertura.layout cheia + teste do leigo na capa, 17/11; 1.8.7 = capa: manchete 6–24% e cena 24–41%, acima do rosto, 17/11; 1.8.6 = capa chocante do Codex com prova e trava no render, 17/11; 1.7.6 = ia_motor cota ver|liberar, 17/11; 1.7.5 = crítico pelo ia.yaml + trava de cota, 17/11; 1.5.4 = Retenção: gancho.referencias (aviso) + CTA de pertencimento antes da pergunta, 13/11; 1.4.4 = chamada D20: ganchos promessa/acusação + CTA sem "me pede o link", 12/11; 1.3.3 = edição com avatar gravado remonta sem exigir prende/nota, 05/11; 1.3.2 = palavra do painel sem rigor; 1.1.0 = fecho segurado + ritmo da fala; 1.2.0 = regras do gancho, quadro 0 + 3 s; 1.3.1 = gancho provocação + entrega, 29/10/2026)
 
 # Gancho (v1.2.0, Nei 28/10/2026: "sim, aplica no r7ex também"). O quadro 0 é a capa: a manchete já escrita, mais forte que a
 # fala, um objeto com dano e uma troca de quadro a cada ~1 s até os 3 s. Tipos de gancho em GANCHO_TIPOS (8 desde a 1.4.4); lista é proibida.
@@ -406,7 +406,13 @@ def cmd_checar(pasta):
         erros += eg
     for i, x in enumerate(f["partes"]):
         texto = CENA.n(x.get("legenda") or x["fala"])
-        if i > 0 and not (x.get("imagem") or x.get("print") or x.get("diagrama") or x.get("logos")):
+        if x.get("clipe"):
+            cl = x["clipe"]
+            if i == 0:
+                erros.append("clipe na parte 1 não vale: a abertura é a capa do Codex (D24)")
+            elif not Path(str(cl.get("de", ""))).expanduser().exists():
+                erros.append(f"parte {i + 1}: clipe.de não existe: {cl.get('de')}")
+        if i > 0 and not (x.get("clipe") or x.get("imagem") or x.get("print") or x.get("diagrama") or x.get("logos")):
             erros.append(f"parte {i + 1} sem imagem, logos, print nem diagrama")
         if x.get("avatar", "pip") not in ("meia", "pip"):
             erros.append(f"parte {i + 1}: avatar deve ser meia ou pip (a parte 1 é sempre meia)")
@@ -700,6 +706,16 @@ def cmd_imagens(pasta):
                 raw.rename(raw.with_name(raw.stem + "-vazio.png"))
                 falha(f"print da parte {i} saiu vazio (página sem conteúdo no headless? tire âncora #…): {x['print']['url']}")
             pecas.print_card(raw, prints / f"p{i}-c.png")
+    for i, x in enumerate(f["partes"], 1):               # 1.14.9: clipe: {de: <mp4>, ini: s, dur: s, selo?} → quadros a 30 fps
+        if x.get("clipe"):
+            cl, d = x["clipe"], p / f"clipes/p{i}"
+            if not (d / "0001.jpg").exists():
+                d.mkdir(parents=True, exist_ok=True)
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(cl.get("ini", 0)), "-t", str(cl.get("dur", 6)), "-i",
+                                str(Path(cl["de"]).expanduser()), "-vf", "fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920",
+                                "-q:v", "3", str(d / "%04d.jpg")], check=True)
+            if not (d / "0001.jpg").exists():
+                falha(f"clipe da parte {i} saiu vazio: confira clipe.ini/dur")
     log("imagens OK — LEIA capa/abertura.png e confira a grafia do título antes do render")
 
 

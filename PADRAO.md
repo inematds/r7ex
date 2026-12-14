@@ -255,6 +255,7 @@ de enxames: a ideia é boa, mas o custo é proibitivo, e não sei por que ainda 
   `titulo`, `nos: [{de: <palavra da fala>, ic: emoji, txt, sub?, cor?: vd}]` (2–6; no terminal `tipo: cmd | out | ok | cm`;
   no hub `centro: {de, ic, txt}`). Fundo preto com grade leve; cada nó acende na palavra. Use em produto/técnico
   (como funciona, o que tem no repo, o comando que roda); deixe a abertura com a arte do Codex.
+- **Clipe (1.14.9, 14/12/2026):** para mostrar produto que se mexe (animação, app, tela gravada), a parte usa `clipe: {de, ini, dur, selo?}` no lugar da imagem; o MP4 entra SEM legenda própria, para não brigar com a karaokê.
 - **Legenda karaokê:** a palavra falada acende; vermelho = perigo, amarelo = ganho e números.
 - **Fecho em fila (D26, 17/11/2026):** a pílula "inema.club" entra quando o Nei diz "inema ponto club"; a caixa vermelha da
   **pergunta** entra SOZINHA depois da última palavra da pergunta (nunca por cima da fala); ~2 s depois, o gesto de comentar,

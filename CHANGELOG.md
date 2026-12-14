@@ -1,3 +1,7 @@
+## 1.14.9 — 14/12/2026
+
+`clipe:` numa parte (2 a 7): `{de: <mp4>, ini: <s>, dur: <s>, selo: <texto opcional>}` mostra o trecho em movimento no lugar da imagem parada. Nasceu para promover o motor do video-mviral, que é animação. A parte 1 continua sendo a capa do Codex (D24).
+
 ## 1.13.9 — 01/12/2026
 
 D33 (Nei, 01/12/2026: manchete "RACHADURA…" "não diz nada"; "isso não vende para ninguém"). O crítico lê o banco de chamadas e a Regra da manchete (produto/ator com nome + o que faz com você, leigo em 1 s, sem metáfora) e roda no Claude Opus 5.5 medium da conta inematds (`claude_dir` no `producao/ia.yaml`, novo no `ia_motor.py`), em vez do Opus low da conta padrão. O Codex ficou sem créditos; o Fable pede créditos extras nessa conta. Teste no rachadura: gancho 5, pede tirar "RACHADURA" (o Opus low tinha dado 7,7).
