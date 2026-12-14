@@ -1,3 +1,4 @@
+| 2026-12-14 | promo-jan-familia: `producao.py --add` rodou mesmo com o `checar` reprovando e a ficha editada depois de aprovada fez o crítico rodar de novo (edição parada) | só chamar `--add` se o `checar` e o `plano` passarem (encadear com `&&`); não editar fala depois do plano aprovado | prompt |
 | 2026-11-23 | empresa-chatgpt (6 shorts): montagem parou com KeyError 'selo' em r7ex/cena.py:246 — fichas escritas à mão sem `selo` | `selo: "GRÁTIS"` nas 6 fichas; proteção: validar campos obrigatórios da ficha antes da montagem | prompt |
 | 2026-11-22 | empresa-chatgpt-lives4: primeira capa avançou sobre a área do rosto e variantes trouxeram texto no papel ou quadro mais largo | regerar em retrato estreito com campos sem rótulo e objetos concentrados no centro | prompt |
 | 2026-11-20 | imersao-d1121-lives9: na primeira capa, o celular avançou sobre a área do rosto | regerar com a base do celular mais alta e concentrar os balões à esquerda | prompt |
