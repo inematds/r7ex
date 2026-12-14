@@ -1,0 +1,158 @@
+slug: motor-viral-lives4
+tema: 'Para de pagar IA de vídeo por tentativa: o Motor Viral faz o filme em código, com o mesmo personagem do começo ao fim e zero crédito de gerador'
+plano:
+  pessoa: quem já testou gerador de vídeo por IA, gastou crédito e jogou cena fora; usa Claude ou ChatGPT, não programa
+  quer: parar de queimar dinheiro em cena que sai torta e ter um personagem que não muda
+  gancho: 'contrário: para de pagar IA de vídeo; prova = filme de 59 segundos com zero crédito'
+  nota: 9
+  destino: https://inematds.github.io/video-mviral/guia/
+  fatos:
+  - 'short de história explicada com bonecos (trilho de trem), 65 s: 34,0 milhões de visualizações, lido na página do YouTube em 13/12/2026; é de OUTRO canal, não do INEMA'
+  - 'no mesmo canal: 15 memes de até 31 s com mediana de 0,25 milhão; 35 histórias explicadas com mediana de 7,8 milhões (medição INEMA, 13/12/2026)'
+  - 'o motor (kit video-mviral, nome de uso Motor Viral) gera o vídeo em código com three.js: bonecos 2D num mundo 3D; sem câmera, sem editor, sem gerador de vídeo por IA e sem placa de vídeo'
+  - 'filme de exemplo feito com ele: o médico Semmelweis, 59 s, zero crédito de gerador de vídeo; publicado em https://www.youtube.com/shorts/e_IlV-Tsaxo'
+  - precisa de Codex ou Claude Code (assinatura que a pessoa já usa), Node, Chrome e ffmpeg, e uma gravação de voz por fala
+  - o kit é grátis e de código aberto
+  - 'a história é um arquivo separado do motor: dá para corrigir uma cena sem refazer as outras; gerar de novo não gasta crédito de vídeo'
+  - o kit NÃO garante visualizações
+pedido: 'Nei, 14/12/2026: "quero um video r7ex promovendo o motor de video-mviral, capa exemplo, capa exemplo: CRIE VÍDEOS VIRAIS QUE ATINGEM MILHÕES DE PESSOAS; que atingem milhões de pessoas, entende
+  como é, e o kit está no inema.club, vídeos de 30 segundos, dois vídeos no lives3 e lives4"'
+gancho:
+  tipo: contrario
+  manchete: CRIE VÍDEOS VIRAIS SEM PAGAR IA DE VÍDEO
+  destaque: VIRAIS
+  objeto: um cartão de crédito sendo triturado por um projetor de cinema, com as tiras saindo como película de filme
+  prova:
+    parte: 1
+    de: zero
+  absolvicao: Não é erro seu
+  entrega: como fazer um filme animado inteiro sem gastar crédito de gerador de vídeo
+  fontes:
+  - nome: YouTube, página do short de outro canal, 13/12/2026
+    trecho: 34.013.026 visualizações
+  - nome: medição INEMA, 13/12/2026
+    trecho: filme Semmelweis, 59 s, feito em código, sem gerador de vídeo
+  referencias:
+  - canal: Sanji Nai-Chien (2,5 mi views)
+    titulo: The $30K/Month AI Faceless Shorts Method Nobody's Talking About
+    abertura: (só título)
+    gatilho: dinheiro + segredo
+  - canal: Mark Ai Guy (1,6 mi views)
+    titulo: How to Make Viral Stickman Animated Shorts Using FREE AI TOOLS
+    abertura: (só título)
+    gatilho: você também pode + grátis
+  - canal: Higgsfield AI (379 mil views)
+    titulo: I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)
+    abertura: (só título)
+    gatilho: novidade + grátis
+  - canal: vidIQ (299 mil views)
+    titulo: How to Build a Faceless Channel YouTube Won't Demonetize
+    abertura: (só título)
+    gatilho: medo de perder
+marca: INEMA · VÍDEO
+selo: ZERO CRÉDITO
+fonte: <b>Medição INEMA</b> e <b>YouTube</b> (short de outro canal), 13/12/2026
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'ilustração cinematográfica: um projetor de cinema antigo e enorme triturando um cartão de crédito dourado, as tiras saindo como película de filme pelo chão; ao lado, um boneco de desenho animado
+    de cabeça redonda branca, óculos redondos e colete verde-água, com cara de espanto; luz dramática, fundo escuro; sem marcas e sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  Trinta e quatro: '34'
+  trinta e quatro: '34'
+  Cinquenta e nove: '59'
+  cinquenta e nove: '59'
+  duzentas: '200'
+partes:
+- etapa: gancho
+  fala: Para de pagar IA de vídeo! O Motor Viral fez um filme de cinquenta e nove segundos com zero crédito de gerador.
+  prende: ordem contra o que todo mundo faz + prova com número
+- etapa: medo
+  fala: 'Você paga, a cena sai torta e você paga de novo. Não é erro seu: cada tentativa é um sorteio.'
+  prende: a dor exata de quem já usou, com absolvição
+  imagem: 'ilustração: uma máquina caça-níquel antiga girando, e nos três visores aparece o mesmo personagem de desenho com três rostos diferentes e deformados; moedas sendo engolidas pela máquina; luz
+    vermelha #ff2a1f, fundo preto; sem letras e sem marcas'
+  painel:
+    k: CADA TENTATIVA
+    borda: red
+    titulo: UM SORTEIO
+    de: sorteio
+- etapa: desejo
+  fala: E é no formato que já passou de trinta e quatro milhões de visualizações em outro canal.
+  prende: o tamanho do público que esse formato alcança
+  clipe:
+    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-medico/motor-medico.mp4
+    ini: 20.4
+    dur: 7
+    selo: 'formato: história explicada'
+  painel:
+    k: 34 MILHÕES
+    borda: am
+    titulo: OUTRO CANAL
+    de: milhões
+- etapa: facilidade
+  fala: 'Você não programa: conta o tema pro Claude ou pro Codex e corrige conversando.'
+  prende: derruba o não sei programar
+  clipe:
+    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-espelho/motor-espelho-historia-espelho.mp4
+    ini: 17
+    dur: 7
+    selo: feito com o kit
+- etapa: descoberta
+  fala: A IA escreve, e o seu computador desenha, com o mesmo personagem do começo ao fim.
+  prende: nome e mecanismo em uma frase
+  clipe:
+    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-espelho/motor-espelho-historia-espelho.mp4
+    ini: 34
+    dur: 8
+    selo: feito com o kit
+  painel:
+    k: O KIT
+    borda: am
+    titulo: O MESMO ROSTO
+    de: mesmo
+- etapa: beneficio
+  fala: Saiu uma cena ruim? Corrige só ela, sem gastar crédito.
+  prende: 'o depois: errar deixa de custar'
+  clipe:
+    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-medico/motor-medico.mp4
+    ini: 34.5
+    dur: 7
+    selo: feito com o kit
+  painel:
+    k: ERROU?
+    borda: vd
+    titulo: SÓ A CENA
+    de: cena
+- etapa: comentario
+  fala: O Motor Viral tá grátis no inema ponto club, e toda semana tem kit novo. E você, que história viraria filme?
+  prende: grátis + pergunta que dá vontade de responder
+  print:
+    url: https://inematds.github.io/video-mviral/guia/
+    selo: o kit, grátis
+cta:
+  de: E
+  a: QUE HISTÓRIA VIRARIA FILME? 👇
+  b: kit grátis no inema.club
+  comentario: a do meu casamento 😅
+club: 'Motor Viral: o kit'
+cores:
+  Para: '#FACC15'
+  zero: '#22c55e'
+  torta: '#ff2a1f'
+  sorteio: '#ff2a1f'
+  ruim: '#ff2a1f'
+  mesmo: '#22c55e'
+  milhões: '#FACC15'
+  Motor: '#FACC15'
+  Viral: '#FACC15'
+  grátis: '#22c55e'
+publicar:
+  fila: lives4
+  titulo: 'Para de pagar IA de vídeo #shorts'
+  contexto: 'Short do INEMA.CLUB. Gerador de vídeo por IA cobra por tentativa e o personagem muda de rosto. O Motor Viral (kit video-mviral) faz diferente: a IA que você já usa (Codex ou Claude Code, por
+    assinatura) escreve o filme em código e o computador desenha quadro por quadro; o personagem é o mesmo do começo ao fim e não gasta crédito de gerador de vídeo. Exemplo de 59 segundos: https://www.youtube.com/shorts/e_IlV-Tsaxo
+    Grátis e de código aberto. Guia: https://inematds.github.io/video-mviral/guia/'
+ritmo:
+  cauda: 3.5

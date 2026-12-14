@@ -3,6 +3,7 @@ __pycache__/
 edicoes/*/avatar/
 edicoes/*/capa/*.png
 edicoes/*/prints/
+edicoes/*/clipes/
 edicoes/*/build/
 edicoes/*/*.mp4
 edicoes/*/cena.js
