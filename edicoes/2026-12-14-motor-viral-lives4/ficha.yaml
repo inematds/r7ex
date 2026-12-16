@@ -103,9 +103,9 @@ partes:
   fala: A IA escreve, e o seu computador desenha, com o mesmo personagem do começo ao fim.
   prende: nome e mecanismo em uma frase
   clipe:
-    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-espelho/motor-espelho-historia-espelho.mp4
-    ini: 34
-    dur: 8
+    de: /home/nmaldaner/projetos/video-mviral/saida/limpo/out-medico/motor-medico.mp4
+    ini: 48.5
+    dur: 7
     selo: feito com o kit
   painel:
     k: O KIT
