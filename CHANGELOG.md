@@ -1,3 +1,7 @@
+## 1.14.10 — 20/12/2026
+
+Cota diária do estúdio HeyGen (Nei, 20/12/2026). `heygen/heygen-studio.mjs` importa o controle único `~/projetos/explicavideos/engine/heygen-cota.mjs`, o mesmo do explicavideos: com um bloqueio de cota aberto (`~/.cache/inemaccbot/heygen-cota.json`) o robô sai com código 5 sem abrir o navegador; se o Gerar voltar 429 (`text_draft.generate`) com a página no editor, sai com código 5 e chama o vigia `wifi/scripts/heygen-cota-confere.py --bloqueio`, que avisa 🟥 no v3, testa a cada 30 min e registra a retomada no `continua`. O `avatar_enviar` mostra a falha como cota, não como "sessão caiu". Teste sem gastar: `HEYGEN_SIMULA_COTA=1`.
+
 ## 1.14.9 — 14/12/2026
 
 `clipe:` numa parte (2 a 7): `{de: <mp4>, ini: <s>, dur: <s>, selo: <texto opcional>}` mostra o trecho em movimento no lugar da imagem parada. Nasceu para promover o motor do video-mviral, que é animação. A parte 1 continua sendo a capa do Codex (D24).
