@@ -128,6 +128,17 @@ CAPA_CHEIA = ("TELA CHEIA: a cena ocupa a imagem inteira, de cima a baixo, sem f
 GERADAS = [Path.home() / d / "generated_images" for d in (".codex", ".codex-2")]
 
 
+def reserva_imagem(parte, arq):
+    """O Codex não gerou: tenta a reserva DEFINIDA em INEMA_IMAGEM_RESERVA (Nei, 22/12/2026). Vazia = não faz nada, e quem
+    chamou para. Cena com texto entre aspas também não: os outros geradores erram letra."""
+    cmd = Path(os.environ.get("R7X_INEMA_IMAGEM") or Path.home() / "projetos/wifi/scripts/inema-imagem")
+    cena = parte["imagem"] + (". Centro da metade de cima vazio e escuro" if parte.get("logos") else "")
+    if not cmd.exists() or re.search(r'["\u201c\u201d]', cena):
+        return
+    r = subprocess.run([str(cmd), "-o", str(arq), "--formato", "9x16"], input=f"{ESTILO}\n{cena}", text=True, capture_output=True, timeout=2400)
+    log((r.stdout or r.stderr).strip()[-300:])
+
+
 def prova_codex(arq, pedido):
     """Grava <arq>.codex.json se o arquivo é cópia byte a byte de uma imagem do image_gen (antes de qualquer ajuste)."""
     import hashlib
@@ -678,6 +689,9 @@ def cmd_imagens(pasta):
         with open(capa / "codex.log", "w") as lg:
             subprocess.run(["codex", "exec", "--skip-git-repo-check", "--dangerously-bypass-approvals-and-sandbox"], input=pedido, text=True,
                            cwd=capa, stdout=lg, stderr=subprocess.STDOUT, timeout=2700)
+        for i, n in nome.items():   # a abertura (manchete desenhada, D24) não tem reserva: sem ela o reel já para
+            if n in falta and not (capa / n).exists() and (capa / "abertura.png").exists():
+                reserva_imagem(f["partes"][i - 1], capa / n)
     if "abertura.png" in falta and (capa / "abertura.png").exists() and not prova_codex(capa / "abertura.png", linhas[0]):
         falha("capa/abertura.png não é cópia de uma imagem do Codex image_gen (generated_images); apague e rode de novo")
     for n in ["abertura.png"] + list(nome.values()):
