@@ -235,14 +235,14 @@
     <tr><td>Plan scoring</td><td>🧠 Claude, with Codex as a fallback if Claude’s quota runs out</td><td class="mut">subscription quota, up to 3 rounds</td><td><code>INEMA_CLAUDE_TOPO</code>, with <code>INEMA_CODEX_EXECUTOR</code> for the fallback</td></tr>
     <tr><td>Avatar</td><td>🧠 HeyGen creates it, 🔌 API downloads it</td><td class="mut">HeyGen subscription quota</td><td class="mut">not applicable</td></tr>
     <tr><td>Cover and images</td><td>🧠 Codex</td><td class="mut">subscription quota</td><td><code>INEMA_CODEX_IMAGEM</code>, which <code>modelos.sh aplicar</code> copies to the Codex <code>model</code> setting</td></tr>
-    <tr><td>Word timing</td><td>⚙️ Local Whisper</td><td class="mut">GPU or CPU</td><td><code>INEMA_TRANSCRICAO_MODELO</code></td></tr>
+    <tr><td>Word timing</td><td>⚙️ Local Whisper</td><td class="mut">GPU or CPU</td><td><code>INEMA_TRANSCRICAO_MOTOR</code> selects what handles it, and <code>INEMA_TRANSCRICAO_MODELO</code> selects the model</td></tr>
     <tr><td>Pacing, scenes, and rendering</td><td>⚙️ Local software</td><td class="mut">processing time</td><td class="mut">no model used</td></tr>
     <tr><td>Video review</td><td>🧠 Codex</td><td class="mut">subscription quota</td><td><code>INEMA_CODEX_EXECUTOR</code></td></tr>
     <tr><td>Sending to the bot</td><td>🔌 Telegram API</td><td class="mut">free</td><td class="mut">no model used</td></tr>
-    <tr><td>Description and tags</td><td>🧠 Codex</td><td class="mut">subscription quota</td><td><code>metadados</code>, in yt-pubx’s <code>ia.yaml</code></td></tr>
+    <tr><td>Description and tags</td><td>🧠 Codex</td><td class="mut">subscription quota</td><td><code>INEMA_CODEX_EXECUTOR</code></td></tr>
     <tr><td>Publishing</td><td>🔌 YouTube API</td><td class="mut">free, with a daily limit</td><td class="mut">no model used</td></tr>
   </table></div>
-  <p class="mut" style="margin-top:16px">The table lists setting names, which stay the same even when the selected model changes. Settings whose names start with <code>INEMA_</code> are in the central <code>~/.config/inema/modelos.env</code> file. <code>metadados</code> is a step in <code>~/.config/yt-pubx/ia.yaml</code>, which belongs to the YouTube publisher. If you install it on a server without a GPU, transcription uses the Groq API, an external service that may charge based on usage.</p>
+  <p class="mut" style="margin-top:16px">The table lists setting names, which stay the same even when the selected model changes. Settings whose names start with <code>INEMA_</code> are in the central <code>~/.config/inema/modelos.env</code> file. In the Docker version, for servers without a GPU, transcription comes configured to use the Groq API, an external service that may charge based on usage.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">

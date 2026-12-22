@@ -235,14 +235,14 @@
     <tr><td>Nota do plano</td><td>🧠 Claude; sem cota, Codex</td><td class="mut">cota da assinatura, até 3 rodadas</td><td><code>INEMA_CLAUDE_TOPO</code>; na reserva, <code>INEMA_CODEX_EXECUTOR</code></td></tr>
     <tr><td>Avatar</td><td>🧠 HeyGen cria, 🔌 API baixa</td><td class="mut">cota da assinatura do HeyGen</td><td class="mut">não se aplica</td></tr>
     <tr><td>Capa e imagens</td><td>🧠 Codex</td><td class="mut">cota da assinatura</td><td><code>INEMA_CODEX_IMAGEM</code>, que o <code>modelos.sh aplicar</code> copia para o <code>model</code> do Codex</td></tr>
-    <tr><td>Tempo das palavras</td><td>⚙️ Whisper local</td><td class="mut">placa de vídeo ou processador</td><td><code>INEMA_TRANSCRICAO_MODELO</code></td></tr>
+    <tr><td>Tempo das palavras</td><td>⚙️ Whisper local</td><td class="mut">placa de vídeo ou processador</td><td><code>INEMA_TRANSCRICAO_MOTOR</code> escolhe quem faz e <code>INEMA_TRANSCRICAO_MODELO</code>, o modelo</td></tr>
     <tr><td>Ritmo, cena e render</td><td>⚙️ Programa</td><td class="mut">tempo de máquina</td><td class="mut">não usa modelo</td></tr>
     <tr><td>Revisão do vídeo</td><td>🧠 Codex</td><td class="mut">cota da assinatura</td><td><code>INEMA_CODEX_EXECUTOR</code></td></tr>
     <tr><td>Envio ao bot</td><td>🔌 API do Telegram</td><td class="mut">grátis</td><td class="mut">não usa modelo</td></tr>
-    <tr><td>Descrição e tags</td><td>🧠 Codex</td><td class="mut">cota da assinatura</td><td><code>metadados</code>, no <code>ia.yaml</code> do yt-pubx</td></tr>
+    <tr><td>Descrição e tags</td><td>🧠 Codex</td><td class="mut">cota da assinatura</td><td><code>INEMA_CODEX_EXECUTOR</code></td></tr>
     <tr><td>Publicação</td><td>🔌 API do YouTube</td><td class="mut">grátis, com limite por dia</td><td class="mut">não usa modelo</td></tr>
   </table></div>
-  <p class="mut" style="margin-top:16px">A tabela mostra o nome da configuração, e não o do modelo, porque o modelo muda e o nome fica. Os nomes que começam com <code>INEMA_</code> ficam no arquivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> é uma etapa do <code>~/.config/yt-pubx/ia.yaml</code>, do publicador do YouTube. Na instalação em servidor sem placa de vídeo, a transcrição usa a API da Groq, um serviço externo que pode cobrar por uso.</p>
+  <p class="mut" style="margin-top:16px">A tabela mostra o nome da configuração, e não o do modelo, porque o modelo muda e o nome fica. Os nomes que começam com <code>INEMA_</code> ficam no arquivo central <code>~/.config/inema/modelos.env</code>. Na versão Docker, para servidor sem placa de vídeo, a transcrição já vem configurada para a API da Groq, um serviço externo que pode cobrar por uso.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">
