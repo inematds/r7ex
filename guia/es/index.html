@@ -111,6 +111,7 @@
   .phase .d span{color:var(--mut);font-size:.92rem}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
+  @media(max-width:540px){#custos table{min-width:0} #custos tr:first-child{display:none} #custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)} #custos tr:last-child{border-bottom:none} #custos td{display:block;padding:1px 0;border:0} #custos td:first-child{font-family:Sora;font-weight:700}}
 </style>
 </head>
 <body>
@@ -216,6 +217,32 @@
     <div class="card"><span class="num">2</span><h3>Filmación</h3><p><code>motor/render.mjs</code> graba la página en un Chrome oculto (pantalla <code>:99</code>), sin abrir nada en la pantalla de quien trabaja.</p></div>
     <div class="card"><span class="num">3</span><h3>Composición</h3><p><code>motor/compor_avatar.sh</code> pone el rostro en la cajita de la esquina, la voz a −14 LUFS y la pista baja, que se atenúa cuando entra la voz, se silencia en la pausa antes de la frase final y continúa durante la tarjeta final.</p></div>
   </div>
+</div></section>
+
+<section id="custos"><div class="wrap">
+  <span class="chip">Qué consume cuota de IA</span>
+  <h2>Dónde se usa IA, dónde basta un programa y dónde se usa una API</h2>
+  <p class="sub">Crear un reel no genera cargos de IA por llamada: la IA funciona con las suscripciones de Claude, Codex y HeyGen. El resto lo hacen programas en tu computadora y servicios de distribución.</p>
+  <div class="grid g3">
+    <div class="card"><h3>🧠 IA por suscripción</h3><p>Escribe la ficha, califica el plan, crea las imágenes, revisa el video y escribe la descripción. Consume la cuota, el límite de uso que ya incluye tu plan.</p></div>
+    <div class="card"><h3>⚙️ Programa en tu computadora</h3><p>Verifica la ficha, detecta cuándo se dice cada palabra, edita y guarda el video. No consume cuota: solo usa tu computadora.</p></div>
+    <div class="card"><h3>🔌 API de servicio</h3><p>Descarga el avatar terminado, envía el video a Telegram y lo publica en YouTube. Ninguna de estas API usa un modelo de texto.</p></div>
+  </div>
+  <div class="tw" style="margin-top:26px"><table>
+    <tr><th>Etapa</th><th>Quién la hace</th><th>Qué consume</th><th>Dónde se cambia el modelo</th></tr>
+    <tr><td>Investigación y ficha</td><td>🧠 Claude</td><td class="mut">cuota de la suscripción</td><td>en el bot: <code>INEMA_CLAUDE_TOPO</code>; en la terminal: el modelo de la sesión abierta</td></tr>
+    <tr><td>Verificación de la ficha</td><td>⚙️ Programa</td><td class="mut">nada</td><td class="mut">no usa modelo</td></tr>
+    <tr><td>Calificación del plan</td><td>🧠 Claude; si se agota la cuota, Codex</td><td class="mut">cuota de la suscripción, hasta 3 rondas</td><td><code>INEMA_CLAUDE_TOPO</code>; para el modelo de respaldo, <code>INEMA_CODEX_EXECUTOR</code></td></tr>
+    <tr><td>Avatar</td><td>🧠 HeyGen lo crea, 🔌 la API lo descarga</td><td class="mut">cuota de la suscripción de HeyGen</td><td class="mut">no aplica</td></tr>
+    <tr><td>Portada e imágenes</td><td>🧠 Codex</td><td class="mut">cuota de la suscripción</td><td><code>INEMA_CODEX_IMAGEM</code>, que <code>modelos.sh aplicar</code> copia al campo <code>model</code> de Codex</td></tr>
+    <tr><td>Tiempos de las palabras</td><td>⚙️ Whisper local</td><td class="mut">tarjeta gráfica o procesador</td><td><code>INEMA_TRANSCRICAO_MODELO</code></td></tr>
+    <tr><td>Ritmo, escenas y renderizado</td><td>⚙️ Programa</td><td class="mut">tiempo de procesamiento</td><td class="mut">no usa modelo</td></tr>
+    <tr><td>Revisión del video</td><td>🧠 Codex</td><td class="mut">cuota de la suscripción</td><td><code>INEMA_CODEX_EXECUTOR</code></td></tr>
+    <tr><td>Envío al bot</td><td>🔌 API de Telegram</td><td class="mut">gratis</td><td class="mut">no usa modelo</td></tr>
+    <tr><td>Descripción y etiquetas</td><td>🧠 Codex</td><td class="mut">cuota de la suscripción</td><td><code>metadados</code>, en el <code>ia.yaml</code> de yt-pubx</td></tr>
+    <tr><td>Publicación</td><td>🔌 API de YouTube</td><td class="mut">gratis, con límite diario</td><td class="mut">no usa modelo</td></tr>
+  </table></div>
+  <p class="mut" style="margin-top:16px">La tabla muestra el nombre de la configuración, que se mantiene aunque cambie el modelo. Los nombres que empiezan con <code>INEMA_</code> están en el archivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> es una etapa de <code>~/.config/yt-pubx/ia.yaml</code>, del publicador de YouTube.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">
