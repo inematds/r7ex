@@ -222,7 +222,7 @@
 <section id="custos"><div class="wrap">
   <span class="chip">What uses your AI quota</span>
   <h2>Where AI, local software, and APIs come in</h2>
-  <p class="sub">Making a reel incurs no per-call AI charges. The AI runs through your Claude, Codex, and HeyGen subscriptions. Everything else runs through software on your computer and delivery services.</p>
+  <p class="sub">With the default setup, making a reel incurs no per-call AI charges. The AI runs through your Claude, Codex, and HeyGen subscriptions. Everything else runs through software on your computer and delivery services.</p>
   <div class="grid g3">
     <div class="card"><h3>🧠 Subscription AI</h3><p>Writes the brief, scores the plan, creates the images, reviews the video, and writes the description. It uses your quota, the usage limit included in your plan.</p></div>
     <div class="card"><h3>⚙️ Software on your computer</h3><p>Checks the brief, finds the timing of each word, and assembles and saves the video. It runs entirely on your computer without using your quota.</p></div>
@@ -242,7 +242,7 @@
     <tr><td>Description and tags</td><td>🧠 Codex</td><td class="mut">subscription quota</td><td><code>metadados</code>, in yt-pubx’s <code>ia.yaml</code></td></tr>
     <tr><td>Publishing</td><td>🔌 YouTube API</td><td class="mut">free, with a daily limit</td><td class="mut">no model used</td></tr>
   </table></div>
-  <p class="mut" style="margin-top:16px">The table lists setting names, which stay the same even when the selected model changes. Settings whose names start with <code>INEMA_</code> are in the central <code>~/.config/inema/modelos.env</code> file. <code>metadados</code> is a step in <code>~/.config/yt-pubx/ia.yaml</code>, which belongs to the YouTube publisher.</p>
+  <p class="mut" style="margin-top:16px">The table lists setting names, which stay the same even when the selected model changes. Settings whose names start with <code>INEMA_</code> are in the central <code>~/.config/inema/modelos.env</code> file. <code>metadados</code> is a step in <code>~/.config/yt-pubx/ia.yaml</code>, which belongs to the YouTube publisher. If you install it on a server without a GPU, transcription uses the Groq API, an external service that may charge based on usage.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">

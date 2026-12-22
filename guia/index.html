@@ -222,7 +222,7 @@
 <section id="custos"><div class="wrap">
   <span class="chip">O que gasta IA</span>
   <h2>Onde entra IA, onde é só programa e onde tem API</h2>
-  <p class="sub">Fazer um reel não gera cobrança de IA por chamada: a IA roda nas assinaturas do Claude, do Codex e do HeyGen. O resto são programas na sua máquina e serviços de entrega.</p>
+  <p class="sub">Na configuração padrão, fazer um reel não gera cobrança de IA por chamada: a IA roda nas assinaturas do Claude, do Codex e do HeyGen. O resto são programas na sua máquina e serviços de entrega.</p>
   <div class="grid g3">
     <div class="card"><h3>🧠 IA por assinatura</h3><p>Escreve a ficha, dá nota ao plano, desenha as imagens, revisa o vídeo e escreve a descrição. Gasta a cota, o limite de uso que já vem no seu plano.</p></div>
     <div class="card"><h3>⚙️ Programa na sua máquina</h3><p>Confere a ficha, acha o tempo de cada palavra, monta e grava o vídeo. Não gasta cota: usa só o seu computador.</p></div>
@@ -242,7 +242,7 @@
     <tr><td>Descrição e tags</td><td>🧠 Codex</td><td class="mut">cota da assinatura</td><td><code>metadados</code>, no <code>ia.yaml</code> do yt-pubx</td></tr>
     <tr><td>Publicação</td><td>🔌 API do YouTube</td><td class="mut">grátis, com limite por dia</td><td class="mut">não usa modelo</td></tr>
   </table></div>
-  <p class="mut" style="margin-top:16px">A tabela mostra o nome da configuração, e não o do modelo, porque o modelo muda e o nome fica. Os nomes que começam com <code>INEMA_</code> ficam no arquivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> é uma etapa do <code>~/.config/yt-pubx/ia.yaml</code>, do publicador do YouTube.</p>
+  <p class="mut" style="margin-top:16px">A tabela mostra o nome da configuração, e não o do modelo, porque o modelo muda e o nome fica. Os nomes que começam com <code>INEMA_</code> ficam no arquivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> é uma etapa do <code>~/.config/yt-pubx/ia.yaml</code>, do publicador do YouTube. Na instalação em servidor sem placa de vídeo, a transcrição usa a API da Groq, um serviço externo que pode cobrar por uso.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">

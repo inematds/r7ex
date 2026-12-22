@@ -222,7 +222,7 @@
 <section id="custos"><div class="wrap">
   <span class="chip">Qué consume cuota de IA</span>
   <h2>Dónde se usa IA, dónde basta un programa y dónde se usa una API</h2>
-  <p class="sub">Crear un reel no genera cargos de IA por llamada: la IA funciona con las suscripciones de Claude, Codex y HeyGen. El resto lo hacen programas en tu computadora y servicios de distribución.</p>
+  <p class="sub">Con la configuración predeterminada, crear un reel no genera cargos de IA por llamada: la IA funciona con las suscripciones de Claude, Codex y HeyGen. El resto lo hacen programas en tu computadora y servicios de distribución.</p>
   <div class="grid g3">
     <div class="card"><h3>🧠 IA por suscripción</h3><p>Escribe la ficha, califica el plan, crea las imágenes, revisa el video y escribe la descripción. Consume la cuota, el límite de uso que ya incluye tu plan.</p></div>
     <div class="card"><h3>⚙️ Programa en tu computadora</h3><p>Verifica la ficha, detecta cuándo se dice cada palabra, edita y guarda el video. No consume cuota: solo usa tu computadora.</p></div>
@@ -242,7 +242,7 @@
     <tr><td>Descripción y etiquetas</td><td>🧠 Codex</td><td class="mut">cuota de la suscripción</td><td><code>metadados</code>, en el <code>ia.yaml</code> de yt-pubx</td></tr>
     <tr><td>Publicación</td><td>🔌 API de YouTube</td><td class="mut">gratis, con límite diario</td><td class="mut">no usa modelo</td></tr>
   </table></div>
-  <p class="mut" style="margin-top:16px">La tabla muestra el nombre de la configuración, que se mantiene aunque cambie el modelo. Los nombres que empiezan con <code>INEMA_</code> están en el archivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> es una etapa de <code>~/.config/yt-pubx/ia.yaml</code>, del publicador de YouTube.</p>
+  <p class="mut" style="margin-top:16px">La tabla muestra el nombre de la configuración, que se mantiene aunque cambie el modelo. Los nombres que empiezan con <code>INEMA_</code> están en el archivo central <code>~/.config/inema/modelos.env</code>. <code>metadados</code> es una etapa de <code>~/.config/yt-pubx/ia.yaml</code>, del publicador de YouTube. Si lo instalas en un servidor sin tarjeta gráfica, la transcripción usa la API de Groq, un servicio externo que puede cobrar por uso.</p>
 </div></section>
 
 <section id="pre"><div class="wrap">
