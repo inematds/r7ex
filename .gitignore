@@ -26,3 +26,6 @@ edicoes/*/producao.log
 # Executor por etapa: telemetria local, sem credenciais
 **/ia-execucoes.jsonl
 producao/ia.lock
+
+# anotações de sessão: só nesta máquina, o repositório é público (Nei, 22/12/2026)
+/handoffs/
