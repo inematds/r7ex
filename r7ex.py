@@ -687,8 +687,11 @@ def cmd_imagens(pasta):
     if falta:
         log(f"Codex: {len(falta)} imagem(ns)…")
         with open(capa / "codex.log", "w") as lg:
-            subprocess.run(["codex", "exec", "--skip-git-repo-check", "--dangerously-bypass-approvals-and-sandbox"], input=pedido, text=True,
-                           cwd=capa, stdout=lg, stderr=subprocess.STDOUT, timeout=2700)
+            try:
+                subprocess.run(["codex", "exec", "--skip-git-repo-check", "--dangerously-bypass-approvals-and-sandbox"], input=pedido, text=True,
+                               cwd=capa, stdout=lg, stderr=subprocess.STDOUT, timeout=2700)
+            except subprocess.TimeoutExpired:
+                log("Codex passou de 45 min; sigo com o que ele salvou")
         for i, n in nome.items():   # a abertura (manchete desenhada, D24) não tem reserva: sem ela o reel já para
             if n in falta and not (capa / n).exists() and (capa / "abertura.png").exists():
                 reserva_imagem(f["partes"][i - 1], capa / n)
