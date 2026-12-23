@@ -67,7 +67,11 @@ def batidas(desce, ancora_y=480, margem=40, zoom_motor=1.03):
         if caixa and (caixa[2] - caixa[0]) * k * zoom_motor > W - 2 * margem:
             # faixa inteira da manchete (largura toda, folga de 30 px, 18 px de degradê): só as letras deixava "fantasma"
             # das letras aproximadas atrás das originais
-            fa, fb, fd = max(0, caixa[1] - 30), min(H, caixa[3] + 30), 18
+            # 22/12/2026: folga proporcional; com 30 px fixos a 1ª linha ampliada (e os acentos, que a máscara não pega)
+            # sobrava repetida no topo da manchete alta (degraus-2027 lives6, 12 e 23)
+            meia_alt = (caixa[3] - caixa[1]) / 2
+            cima, baixo = round((meia_alt + 60) * k - meia_alt), max(30, round(meia_alt * (k - 1)) + 10)
+            fa, fb, fd = max(0, caixa[1] - cima), min(H, caixa[3] + baixo), 18
             faixa = Image.new("L", (W, H), 0); d = ImageDraw.Draw(faixa)
             d.rectangle((0, fa, W, fb), fill=255)
             for t in range(1, fd + 1):
