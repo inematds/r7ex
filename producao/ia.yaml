@@ -47,7 +47,7 @@ etapas:
     motor: claude
     modelo: TOPO
     esforco: TOPO
-    claude_dir: ~/.claude-inematds   # Nei 01/12/2026: crítico na conta inematds (Codex sem créditos; Fable pede créditos extras nessa conta, Opus até decidir). 22/12/2026: nível TOPO do modelos.env (hoje Opus medium); se o TOPO virar Fable, conferir os créditos desta conta
+    # Segue a conta do Claude em uso (Nei, 29/12/2026); até então fixo na inematds (01/12/2026). Se o TOPO virar Fable, conferir os créditos da conta.
     capacidade: texto
     timeout: 900
     max_tokens: 12000
