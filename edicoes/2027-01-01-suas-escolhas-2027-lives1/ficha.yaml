@@ -1,0 +1,158 @@
+slug: suas-escolhas-2027-lives1
+tema: 'Suas escolhas 2027 · comunidade: fazer parte de 2027 construindo'
+pedido: 'Nei, 01/01/2027, v3: "quero um projeto falando de futuro com visão que as escolhas são de cada um, mas tem de ser consciente, e aí mostra as opções lado a lado; que no final você tem que ter consistência
+  do que você quer nessa vida, e se você quer ser alguém que constrói alguma coisa tem que começar a aprender, praticar. E é isso que o INEMA.CLUB espera para 2027"'
+plano:
+  pessoa: gente da comunidade INEMA, que já acompanha as novidades e usa o chat, mas ainda não construiu nada seu
+  quer: terminar 2027 com uma coisa sua, construída junto
+  gancho: 'contrario: Não passa dois mil e vinte e sete só assistindo os outros construírem! Eu acho que o futuro é escolha de cada um, mas tem que ser consciente.'
+  nota: 8
+  destino: https://inema.club
+  fatos:
+  - 'opinião do Nei (pedido de 01/01/2027): as escolhas são de cada um, têm de ser conscientes; consistência; quem quer construir começa a aprender e praticar'
+  - as opções e o que cada uma pede ou dá são exemplos para pensar, não estatística
+  - 'inema.club: conteúdo aberto e gratuito'
+  posicao: 'As escolhas são de cada um, mas têm de ser conscientes. Depois é consistência: quem quer construir tem que começar a aprender e praticar.'
+gancho:
+  tipo: contrario
+  publico_ja_sabe: sim
+  manchete: NÃO PASSE 2027 SÓ ASSISTINDO
+  destaque: ASSISTINDO
+  objeto: um sofá afundado diante de uma televisão ligada, com a parede da casa em obra parada atrás
+  prova:
+    parte: 1
+    de: '2027'
+  absolvicao: não é preguiça sua
+  entrega: três caminhos lado a lado, o que cada um pede e dá, e como começar o escolhido
+  referencias:
+  - canal: Deivison Pedroza (814 mil views)
+    titulo: Só você pode escolher o seu futuro
+    abertura: (só título)
+    gatilho: responsabilidade na mão da pessoa
+  - canal: Diego Menin (158 mil views)
+    titulo: Sua vida depende das suas escolhas
+    abertura: (só título)
+    gatilho: afirmação direta sobre a vida da pessoa
+  - canal: Mariana Santos (1,4 mi views)
+    titulo: Me dê 20 minutos e eu te vicio em disciplina em 2027
+    abertura: (só título)
+    gatilho: promessa com prazo + ano
+  fontes:
+  - nome: visão do Nei Maldaner, 01/01/2027
+    trecho: as escolhas de cada um, mas tem de ser consciente
+marca: INEMA · SUAS ESCOLHAS 2027
+selo: ESCOLHA CONSCIENTE
+fonte: <b>Visão do Nei Maldaner</b> · exemplos para pensar
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: sala de casa de noite: uma pessoa de costas afundada no sofá, presa na luz vermelha de uma televisão enorme, enquanto
+    pela janela se vê uma obra iluminada crescendo sem ela; sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  dois mil e vinte e sete: '2027'
+  Dois mil e vinte e sete: '2027'
+  quarenta anos: 40 anos
+partes:
+- etapa: gancho
+  fala: Não passa dois mil e vinte e sete só assistindo os outros construírem! Eu acho que o futuro é escolha de cada um, mas tem que ser consciente.
+  prende: contradiz o que a pessoa faz ou diz hoje, com a posição do Nei logo atrás
+- etapa: medo
+  fala: 'Porque o ano vai passar, e muita gente nem vai ter escolhido nada. E olha, não é preguiça sua: ninguém para pra te mostrar as opções.'
+  prende: ela se reconhece na cena e é absolvida
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: calendário de parede com as folhas do ano voando arrancadas pelo vento numa cozinha vazia, luz vermelha #ff2a1f; o
+    assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: passar
+    k: SEM ESCOLHER
+    borda: red
+    titulo: E O ANO PASSOU
+- etapa: desejo
+  fala: Então coloca lado a lado. Você pode só acompanhar, e fica por dentro. Pode usar, e se ajuda no dia a dia. Ou pode construir, e fica com uma coisa sua.
+  prende: 'as três opções lado a lado: ela procura a sua'
+  diagrama:
+    forma: colunas
+    titulo: LADO A LADO
+    nos:
+    - de: acompanhar
+      ic: 👀
+      txt: Acompanhar
+      pede: pouco tempo
+      da: ficar por dentro
+    - de: usar
+      ic: 📱
+      txt: Usar
+      pede: treino
+      da: ajuda no dia a dia
+    - de: construir
+      ic: 🛠️
+      txt: Construir
+      pede: prática
+      da: uma coisa sua
+      cor: vd
+- etapa: facilidade
+  fala: Nenhuma tá errada. Ruim é querer uma e viver a outra. É igual dizer que vai correr e deixar o tênis na caixa.
+  prende: nenhuma opção é errada, e uma comparação que todo mundo já viveu
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um par de tênis de corrida novo dentro da caixa aberta, coberto de poeira, no chão ao lado da porta de casa, com a
+    rua ensolarada lá fora; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: caixa
+    k: NENHUMA É ERRADA
+    borda: am
+    titulo: O TÊNIS NA CAIXA
+- etapa: descoberta
+  fala: 'Se você quer construir, começa pequeno: aprende uma coisa, pratica na mesma semana e mostra pra alguém.'
+  prende: um começo pequeno, que cabe na semana
+  diagrama:
+    forma: fluxo
+    titulo: APRENDA E PRATIQUE
+    nos:
+    - de: aprende
+      ic: 📖
+      txt: Aprenda uma coisa
+      sub: só uma
+    - de: pratica
+      ic: 🛠️
+      txt: Pratique
+      sub: na mesma semana
+    - de: mostra
+      ic: 🤝
+      txt: Mostre
+      sub: pra alguém
+      cor: vd
+- etapa: beneficio
+  fala: O que muda o seu ano não é a vontade de janeiro, é o que você ainda faz em março.
+  prende: a máxima que a pessoa repete
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: o mesmo par de tênis agora gasto e sujo de barro, no pé de alguém subindo uma ladeira ao amanhecer, luz amarela quente;
+    o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: março
+    k: CONSISTÊNCIA
+    borda: vd
+    titulo: O QUE VOCÊ FAZ EM MARÇO
+- etapa: comentario
+  fala: É isso que a gente espera pra esse ano. Toda semana tem kit novo, grátis, no inema ponto club. E você, vai assistir, usar ou construir?
+  prende: comunidade e uma pergunta pessoal de uma linha
+  print:
+    url: https://inema.club
+    selo: conteúdo novo toda semana, grátis
+cta:
+  de: E
+  a: ASSISTIR, USAR OU CONSTRUIR? 👇
+  b: grátis no inema.club
+  comentario: esse ano eu construo 💪
+club: Suas escolhas 2027
+cores:
+  '2027': '#FACC15'
+  construir: '#FACC15'
+  escolher: '#FACC15'
+  pratica: '#FACC15'
+publicar:
+  fila: lives1
+  titulo: 'Não passe 2027 só assistindo #shorts'
+  contexto: 'Short do INEMA.CLUB com o Nei Maldaner em primeira pessoa. Público: gente da comunidade INEMA, que já acompanha as novidades e usa o chat, mas ainda não construiu nada seu. Tema: comunidade:
+    fazer parte de 2027 construindo. Mensagem: o futuro depende das escolhas de cada um, feitas com consciência; as opções aparecem lado a lado, nenhuma é errada; depois é consistência, e quem quer construir
+    começa a aprender e praticar. É a visão do Nei, sem promessa de renda ou emprego. Título e descrição próprios deste público. Conteúdo aberto: https://inema.club. Pergunta do fecho: ASSISTIR, USAR OU
+    CONSTRUIR?'
+ritmo:
+  cauda: 2.5

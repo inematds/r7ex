@@ -1,0 +1,158 @@
+slug: suas-escolhas-2027-lives3
+tema: 'Suas escolhas 2027 · quem começa a aprender IA: praticar em vez de guardar aula'
+pedido: 'Nei, 01/01/2027, v3: "quero um projeto falando de futuro com visão que as escolhas são de cada um, mas tem de ser consciente, e aí mostra as opções lado a lado; que no final você tem que ter consistência
+  do que você quer nessa vida, e se você quer ser alguém que constrói alguma coisa tem que começar a aprender, praticar. E é isso que o INEMA.CLUB espera para 2027"'
+plano:
+  pessoa: quem está começando a aprender IA, salva vídeo e aula e quase nunca pratica; não programa
+  quer: aprender de verdade e usar no dia a dia
+  gancho: 'contrario: Pare de salvar aula de inteligência artificial que você nunca abre! Pra dois mil e vinte e sete, eu acho que quem quer construir tem que praticar.'
+  nota: 8
+  destino: https://inema.club
+  fatos:
+  - 'opinião do Nei (pedido de 01/01/2027): as escolhas são de cada um, têm de ser conscientes; consistência; quem quer construir começa a aprender e praticar'
+  - as opções e o que cada uma pede ou dá são exemplos para pensar, não estatística
+  - 'inema.club: conteúdo aberto e gratuito'
+  posicao: 'As escolhas são de cada um, mas têm de ser conscientes. Depois é consistência: quem quer construir tem que começar a aprender e praticar.'
+gancho:
+  tipo: contrario
+  publico_ja_sabe: sim
+  manchete: PARE DE SALVAR AULA QUE VOCÊ NUNCA ABRE
+  destaque: NUNCA
+  objeto: uma torre de cadernos e pen drives empoeirados prestes a cair
+  prova:
+    parte: 1
+    de: '2027'
+  absolvicao: não é falta de capacidade
+  entrega: três caminhos lado a lado, o que cada um pede e dá, e como começar o escolhido
+  referencias:
+  - canal: Deivison Pedroza (814 mil views)
+    titulo: Só você pode escolher o seu futuro
+    abertura: (só título)
+    gatilho: responsabilidade na mão da pessoa
+  - canal: Diego Menin (158 mil views)
+    titulo: Sua vida depende das suas escolhas
+    abertura: (só título)
+    gatilho: afirmação direta sobre a vida da pessoa
+  - canal: Mariana Santos (1,4 mi views)
+    titulo: Me dê 20 minutos e eu te vicio em disciplina em 2027
+    abertura: (só título)
+    gatilho: promessa com prazo + ano
+  fontes:
+  - nome: visão do Nei Maldaner, 01/01/2027
+    trecho: as escolhas de cada um, mas tem de ser consciente
+marca: INEMA · SUAS ESCOLHAS 2027
+selo: ESCOLHA CONSCIENTE
+fonte: <b>Visão do Nei Maldaner</b> · exemplos para pensar
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: quarto de noite: uma pessoa de costas numa mesa pequena, quase soterrada por uma torre torta de cadernos e livros fechados
+    que começa a desabar sobre ela, celular aceso na mão; sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  dois mil e vinte e sete: '2027'
+  Dois mil e vinte e sete: '2027'
+  quarenta anos: 40 anos
+partes:
+- etapa: gancho
+  fala: Pare de salvar aula de inteligência artificial que você nunca abre! Pra dois mil e vinte e sete, eu acho que quem quer construir tem que praticar.
+  prende: contradiz o que a pessoa faz ou diz hoje, com a posição do Nei logo atrás
+- etapa: medo
+  fala: 'Você diz que vê no sábado, e no sábado aparece outra. E olha, não é falta de capacidade: é que você ainda não escolheu, de forma consciente, pra que quer aprender.'
+  prende: ela se reconhece na cena e é absolvida
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um celular numa mesa de cabeceira com dezenas de miniaturas de vídeo empilhadas saindo da tela, a pessoa dormindo
+    ao fundo de costas, luz vermelha #ff2a1f; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: sábado
+    k: SEM ESCOLHER
+    borda: red
+    titulo: FICA PRA SÁBADO
+- etapa: desejo
+  fala: Então olha lado a lado. Por curiosidade, pede pouco tempo e te deixa por dentro. Pra trabalhar, pede treino e te ajuda nas tarefas. Pra construir, pede paciência e te deixa com uma coisa sua.
+  prende: 'as três opções lado a lado: ela procura a sua'
+  diagrama:
+    forma: colunas
+    titulo: LADO A LADO
+    nos:
+    - de: curiosidade
+      ic: 💡
+      txt: Conhecer
+      pede: pouco tempo
+      da: ficar por dentro
+    - de: trabalhar
+      ic: 💼
+      txt: Trabalhar
+      pede: treino
+      da: ajuda nas tarefas
+    - de: construir
+      ic: 🛠️
+      txt: Construir
+      pede: paciência
+      da: uma coisa sua
+      cor: vd
+- etapa: facilidade
+  fala: 'As três valem. Mas é igual academia: pagar a matrícula não faz músculo, o que faz é ir.'
+  prende: nenhuma opção é errada, e uma comparação que todo mundo já viveu
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um haltere com teia de aranha no chão de uma academia vazia de bairro, um cartão de matrícula em branco pendurado
+    nele; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: matrícula
+    k: NENHUMA É ERRADA
+    borda: am
+    titulo: MATRÍCULA NÃO FAZ MÚSCULO
+- etapa: descoberta
+  fala: Então pega uma tarefa sua dessa semana, aprende só o que ela pede e repete até ficar pronta.
+  prende: um começo pequeno, que cabe na semana
+  diagrama:
+    forma: fluxo
+    titulo: APRENDA E PRATIQUE
+    nos:
+    - de: tarefa
+      ic: 📌
+      txt: Escolha 1 tarefa
+      sub: sua, dessa semana
+    - de: aprende
+      ic: 📖
+      txt: Aprenda
+      sub: só o que ela pede
+    - de: repete
+      ic: 🔁
+      txt: Repita
+      sub: até ficar pronta
+      cor: vd
+- etapa: beneficio
+  fala: Aula assistida você esquece. O que você fez com a sua mão, fica.
+  prende: a máxima que a pessoa repete
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: duas mãos sujas de tinta terminando de montar um objeto de madeira numa bancada, luz amarela quente; o assunto ENORME
+    na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: mão
+    k: CONSISTÊNCIA
+    borda: vd
+    titulo: O QUE VOCÊ FAZ, FICA
+- etapa: comentario
+  fala: É isso que a gente espera pra esse ano. Toda semana tem kit novo, grátis, no inema ponto club. E você, o que aprendeu por último e usou de verdade?
+  prende: comunidade e uma pergunta pessoal de uma linha
+  print:
+    url: https://inema.club
+    selo: conteúdo novo toda semana, grátis
+cta:
+  de: E
+  a: O QUE VOCÊ APRENDEU E USOU? 👇
+  b: grátis no inema.club
+  comentario: aprendi e já usei no trabalho 🙌
+club: Suas escolhas 2027
+cores:
+  '2027': '#FACC15'
+  construir: '#FACC15'
+  escolher: '#FACC15'
+  pratica: '#FACC15'
+publicar:
+  fila: lives3
+  titulo: 'Pare de salvar aula de IA que você nunca abre #shorts'
+  contexto: 'Short do INEMA.CLUB com o Nei Maldaner em primeira pessoa. Público: quem está começando a aprender IA, salva vídeo e aula e quase nunca pratica; não programa. Tema: quem começa a aprender IA:
+    praticar em vez de guardar aula. Mensagem: o futuro depende das escolhas de cada um, feitas com consciência; as opções aparecem lado a lado, nenhuma é errada; depois é consistência, e quem quer construir
+    começa a aprender e praticar. É a visão do Nei, sem promessa de renda ou emprego. Título e descrição próprios deste público. Conteúdo aberto: https://inema.club. Pergunta do fecho: O QUE VOCÊ APRENDEU
+    E USOU?'
+ritmo:
+  cauda: 2.5

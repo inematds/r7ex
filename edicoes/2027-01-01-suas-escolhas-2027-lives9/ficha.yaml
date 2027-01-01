@@ -1,0 +1,158 @@
+slug: suas-escolhas-2027-lives9
+tema: 'Suas escolhas 2027 · 40+ e 60+: ainda dá para escolher'
+pedido: 'Nei, 01/01/2027, v3: "quero um projeto falando de futuro com visão que as escolhas são de cada um, mas tem de ser consciente, e aí mostra as opções lado a lado; que no final você tem que ter consistência
+  do que você quer nessa vida, e se você quer ser alguém que constrói alguma coisa tem que começar a aprender, praticar. E é isso que o INEMA.CLUB espera para 2027"'
+plano:
+  pessoa: pessoa de 40 a 70 anos, com muita experiência e receio de tecnologia; quase não usa IA
+  quer: sentir que ainda pode escolher e começar algo
+  gancho: 'contrario: Para de dizer que já passou da idade! Eu tô há quarenta anos na tecnologia e continuo aprendendo.'
+  nota: 8
+  destino: https://inema.club
+  fatos:
+  - 'opinião do Nei (pedido de 01/01/2027): as escolhas são de cada um, têm de ser conscientes; consistência; quem quer construir começa a aprender e praticar'
+  - as opções e o que cada uma pede ou dá são exemplos para pensar, não estatística
+  - 'inema.club: conteúdo aberto e gratuito'
+  - 'Nei, TikTok de 23/03/2025 (voz-nei-corpus): ''40 anos estou aí, sempre com tecnologia, mas também me adaptando'''
+  posicao: 'As escolhas são de cada um, mas têm de ser conscientes. Depois é consistência: quem quer construir tem que começar a aprender e praticar.'
+gancho:
+  tipo: contrario
+  publico_ja_sabe: nao
+  manchete: PARE DE DIZER QUE PASSOU DA IDADE
+  destaque: IDADE
+  objeto: uma porta enorme se fechando, com a luz amarela sumindo pela fresta
+  prova:
+    parte: 1
+    de: '40'
+  absolvicao: não é a idade que te segura
+  entrega: três caminhos lado a lado, o que cada um pede e dá, e como começar o escolhido
+  referencias:
+  - canal: Deivison Pedroza (814 mil views)
+    titulo: Só você pode escolher o seu futuro
+    abertura: (só título)
+    gatilho: responsabilidade na mão da pessoa
+  - canal: Diego Menin (158 mil views)
+    titulo: Sua vida depende das suas escolhas
+    abertura: (só título)
+    gatilho: afirmação direta sobre a vida da pessoa
+  - canal: Mariana Santos (1,4 mi views)
+    titulo: Me dê 20 minutos e eu te vicio em disciplina em 2027
+    abertura: (só título)
+    gatilho: promessa com prazo + ano
+  fontes:
+  - nome: visão do Nei Maldaner, 01/01/2027
+    trecho: as escolhas de cada um, mas tem de ser consciente
+marca: INEMA · SUAS ESCOLHAS 2027
+selo: ESCOLHA CONSCIENTE
+fonte: <b>Visão do Nei Maldaner</b> · exemplos para pensar
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: corredor de casa antiga: uma pessoa grisalha de costas, sentada numa cadeira, diante de uma porta enorme se fechando
+    com uma luz amarela forte escapando pela fresta; sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  dois mil e vinte e sete: '2027'
+  Dois mil e vinte e sete: '2027'
+  quarenta anos: 40 anos
+partes:
+- etapa: gancho
+  fala: Para de dizer que já passou da idade! Eu tô há quarenta anos na tecnologia e continuo aprendendo.
+  prende: contradiz o que a pessoa faz ou diz hoje, com a posição do Nei logo atrás
+- etapa: medo
+  fala: 'Você viu chegar o computador, a internet, o celular, e se virou. Não é a idade que te segura: é achar que não dá mais pra escolher.'
+  prende: ela se reconhece na cena e é absolvida
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: uma prateleira antiga com um computador dos anos noventa, um telefone de disco e um celular velho, iluminados por
+    luz vermelha #ff2a1f, poeira no ar; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: celular
+    k: SEM ESCOLHER
+    borda: red
+    titulo: VOCÊ JÁ SE VIROU ANTES
+- etapa: desejo
+  fala: Então coloca lado a lado. Descansar é escolha boa, e te dá sossego. Ensinar o que você sabe pede conversa, e te dá companhia. Construir pede treino, e te dá um projeto só seu.
+  prende: 'as três opções lado a lado: ela procura a sua'
+  diagrama:
+    forma: colunas
+    titulo: LADO A LADO
+    nos:
+    - de: descansar
+      ic: 🌿
+      txt: Descansar
+      pede: parar de correr
+      da: sossego
+    - de: ensinar
+      ic: 🗣️
+      txt: Ensinar
+      pede: conversa
+      da: companhia
+    - de: construir
+      ic: 🛠️
+      txt: Construir
+      pede: treino
+      da: um projeto só seu
+      cor: vd
+- etapa: facilidade
+  fala: Nenhuma é errada, se a escolha é consciente. O que pesa é ficar na sala de espera da própria vida.
+  prende: nenhuma opção é errada, e uma comparação que todo mundo já viveu
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: uma sala de espera vazia com fileira de cadeiras e uma única pessoa grisalha sentada de costas, relógio grande sem
+    números na parede; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: espera
+    k: NENHUMA É ERRADA
+    borda: am
+    titulo: SAIA DA SALA DE ESPERA
+- etapa: descoberta
+  fala: Quer construir? Conta pra inteligência artificial uma história do seu trabalho e pede pra ela organizar. Aí você corrige, porque quem viveu foi você. E toda semana, conta outra.
+  prende: um começo pequeno, que cabe na semana
+  diagrama:
+    forma: fluxo
+    titulo: APRENDA E PRATIQUE
+    nos:
+    - de: conta
+      ic: 🗣️
+      txt: Conte uma história
+      sub: do seu trabalho
+    - de: organizar
+      ic: 📝
+      txt: A IA organiza
+      sub: num texto
+    - de: corrige
+      ic: ✅
+      txt: Você corrige
+      sub: e conta outra
+      cor: vd
+- etapa: beneficio
+  fala: Experiência guardada vira lembrança. Praticada, vira caminho.
+  prende: a máxima que a pessoa repete
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: mãos enrugadas consertando com firmeza uma peça numa oficina iluminada pela janela, luz amarela quente; o assunto
+    ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: caminho
+    k: CONSISTÊNCIA
+    borda: vd
+    titulo: PRATICAR VIRA CAMINHO
+- etapa: comentario
+  fala: É isso que a gente espera pra dois mil e vinte e sete. Toda semana tem kit novo, grátis, no inema ponto club. E você, o que vai começar esse ano?
+  prende: comunidade e uma pergunta pessoal de uma linha
+  print:
+    url: https://inema.club
+    selo: conteúdo novo toda semana, grátis
+cta:
+  de: E
+  a: O QUE VAI COMEÇAR ESSE ANO? 👇
+  b: grátis no inema.club
+  comentario: escrever o meu livro ✍️
+club: Suas escolhas 2027
+cores:
+  '2027': '#FACC15'
+  construir: '#FACC15'
+  escolher: '#FACC15'
+  pratica: '#FACC15'
+publicar:
+  fila: lives9
+  titulo: 'Pare de dizer que passou da idade #shorts'
+  contexto: 'Short do INEMA.CLUB com o Nei Maldaner em primeira pessoa. Público: pessoa de 40 a 70 anos, com muita experiência e receio de tecnologia; quase não usa IA. Tema: 40+ e 60+: ainda dá para escolher.
+    Mensagem: o futuro depende das escolhas de cada um, feitas com consciência; as opções aparecem lado a lado, nenhuma é errada; depois é consistência, e quem quer construir começa a aprender e praticar.
+    É a visão do Nei, sem promessa de renda ou emprego. Título e descrição próprios deste público. Conteúdo aberto: https://inema.club. Pergunta do fecho: O QUE VAI COMEÇAR ESSE ANO?'
+ritmo:
+  cauda: 2.5

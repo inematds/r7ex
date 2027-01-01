@@ -251,7 +251,7 @@ de enxames: a ideia é boa, mas o custo é proibitivo, e não sei por que ainda 
 - **Painel por parte:** 2–4 itens com emoji entrando **na palavra certa** (só o que já foi dito, no máximo 3 na tela); **contador** sempre que houver número;
   borda vermelha no medo, amarela no ganho, verde na solução.
 - **Prova real:** pelo menos 1 print da página do inema.club / curso.
-- **Diagrama animado** (D12, 19/10/2026): uma parte pode trocar a imagem por `diagrama:` — `forma: fluxo | hub | terminal`,
+- **Diagrama animado** (D12, 19/10/2026): uma parte pode trocar a imagem por `diagrama:` — `forma: fluxo | hub | terminal | colunas` (colunas = 2 ou 3 opções lado a lado, nó com `txt`, `pede`, `da`),
   `titulo`, `nos: [{de: <palavra da fala>, ic: emoji, txt, sub?, cor?: vd}]` (2–6; no terminal `tipo: cmd | out | ok | cm`;
   no hub `centro: {de, ic, txt}`). Fundo preto com grade leve; cada nó acende na palavra. Use em produto/técnico
   (como funciona, o que tem no repo, o comando que roda); deixe a abertura com a arte do Codex.

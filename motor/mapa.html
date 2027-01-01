@@ -226,6 +226,13 @@ body.limpo .pino .pt{width:30px;height:30px}
 /* D26 (17/11/2026): até 4 nós = nós grandes ocupando a área (a tela da explicação não fica vazia) */
 #diag .gd .no{padding:34px 36px;gap:30px;border-width:3px}#diag .gd .no .ic{font-size:84px}#diag .gd .no .tx{font-size:60px}#diag .gd .no .tx small{font-size:32px}
 #diag .gd .seta{height:92px}#diag .gd .dt{font-size:40px;margin-bottom:40px}
+/* colunas (01/01/2027): opções lado a lado, cada uma com o que pede e o que dá */
+#diag .cols{display:flex;gap:24px;align-items:stretch}
+#diag .cols .co{flex:1 1 0;min-width:0;background:rgba(20,24,32,.94);border:3px solid rgba(255,255,255,.14);border-radius:24px;padding:34px 12px;box-sizing:border-box;text-align:center}
+#diag .cols .co.at{border-color:#FACC15;box-shadow:0 0 44px rgba(250,204,21,.28)}#diag .cols .co.vd{border-color:#22c55e;box-shadow:0 0 44px rgba(34,197,94,.25)}
+#diag .cols .ic{font-size:92px;line-height:1}#diag .cols .nm{font:900 37px/1.12 Inter;color:#fff;margin:22px 0 26px;min-height:94px;display:flex;align-items:center;justify-content:center}
+#diag .cols .rt{font:900 24px Inter;letter-spacing:3px;color:#a8b0bd;border-top:2px solid rgba(255,255,255,.14);padding-top:22px}#diag .cols .rt.da{color:#FACC15;margin-top:26px}
+#diag .cols .vl{font:800 33px/1.18 Inter;color:#fff;margin-top:10px;min-height:84px}
 #diag .gd .hub .no{width:400px;padding:26px 30px}#diag .gd .hub .no .ic{font-size:70px}#diag .gd .hub .no .tx{font-size:50px}
 #diag .gd .hub .cx{width:360px;height:360px}#diag .gd .hub .cx .ic{font-size:96px}#diag .gd .hub .cx .tx{font-size:46px}
 </style></head>
@@ -422,7 +429,7 @@ function ranking(r,t,p){
     `<span class="vl" style="color:${n==0?(r.cor_top||r.cor):'#fff'}">${Math.round(i.v*k).toLocaleString('pt-BR')} ${r.unid||''}</span></div>`).join('')+'</div>';
 }
 
-// diagrama: d={ini,fim,forma:fluxo|hub|terminal,titulo,nos:[{t,ic,txt,sub,cor?,tipo?}],centro?}
+// diagrama: d={ini,fim,forma:fluxo|hub|terminal|colunas,titulo,nos:[{t,ic,txt,sub,cor?,tipo?}],centro?}
 function diagrama(t){
   const D=document.getElementById('diag'); const d=(C.diagramas||[]).find(x=>t>=x.ini&&t<=x.fim);
   if(!d){D.style.opacity=0; return;}
@@ -448,6 +455,11 @@ function diagrama(t){
     if(d.centro){const k=ent(Math.min(d.centro.t,d.ini+.3),.5), rc=d.grande?180:140; h+=`<div class="cx" style="left:${cx-rc}px;top:${cy-rc}px;opacity:${k};transform:scale(${.8+.2*k})"><div class="ic">${d.centro.ic||''}</div><div class="tx">${d.centro.txt}</div></div>`;}
     d.nos.forEach((n,i)=>{ const k=ent(n.t,.4); const [x,y]=pos[i], wn=d.grande?400:290;
       h+=`<div class="no ${i===ultimo?(n.cor==='vd'?'vd':'at'):''}" style="left:${clamp(x-wn/2,0,W-wn)}px;top:${y-(d.grande?90:70)}px;opacity:${k};transform:scale(${.9+.1*k})"><div class="ic">${n.ic||''}</div><div class="tx">${n.txt}${n.sub?`<small>${n.sub}</small>`:''}</div></div>`; });
+    h+='</div>';
+  } else if(d.forma==='colunas'){   // as colunas já aparecem apagadas; cada uma acende na palavra falada
+    h+='<div class="cols">';
+    d.nos.forEach((n,i)=>{ const k=ent(n.t,.4), base=.28*ent(d.ini+.1);
+      h+=`<div class="co ${i===ultimo?(n.cor==='vd'?'vd':'at'):''}" style="opacity:${Math.max(base,k)}"><div class="ic">${n.ic||''}</div><div class="nm">${n.txt}</div><div class="rt">PEDE</div><div class="vl">${n.pede||''}</div><div class="rt da">DÁ</div><div class="vl">${n.da||''}</div></div>`; });
     h+='</div>';
   } else {
     d.nos.forEach((n,i)=>{ const k=ent(n.t,.4);

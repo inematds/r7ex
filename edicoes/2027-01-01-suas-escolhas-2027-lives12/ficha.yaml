@@ -1,0 +1,158 @@
+slug: suas-escolhas-2027-lives12
+tema: 'Suas escolhas 2027 · profissional e dono de negócio: escolher o tamanho'
+pedido: 'Nei, 01/01/2027, v3: "quero um projeto falando de futuro com visão que as escolhas são de cada um, mas tem de ser consciente, e aí mostra as opções lado a lado; que no final você tem que ter consistência
+  do que você quer nessa vida, e se você quer ser alguém que constrói alguma coisa tem que começar a aprender, praticar. E é isso que o INEMA.CLUB espera para 2027"'
+plano:
+  pessoa: profissional liberal ou dono de pequeno negócio, sem tempo, que usa o chat de IA às vezes e não programa
+  quer: um negócio que caiba na vida dele
+  gancho: 'contrario: Você não precisa crescer em dois mil e vinte e sete! Todo mundo manda crescer, mas eu acho que a escolha é sua, e tem que ser consciente.'
+  nota: 8
+  destino: https://inema.club
+  fatos:
+  - 'opinião do Nei (pedido de 01/01/2027): as escolhas são de cada um, têm de ser conscientes; consistência; quem quer construir começa a aprender e praticar'
+  - as opções e o que cada uma pede ou dá são exemplos para pensar, não estatística
+  - 'inema.club: conteúdo aberto e gratuito'
+  posicao: 'As escolhas são de cada um, mas têm de ser conscientes. Depois é consistência: quem quer construir tem que começar a aprender e praticar.'
+gancho:
+  tipo: contrario
+  publico_ja_sabe: nao
+  manchete: SEU NEGÓCIO NÃO PRECISA CRESCER EM 2027
+  destaque: NÃO
+  objeto: uma pilha de caixas e pastas alta demais, rachando a mesa de um escritório pequeno
+  prova:
+    parte: 1
+    de: '2027'
+  absolvicao: não é falta de ambição
+  entrega: três caminhos lado a lado, o que cada um pede e dá, e como começar o escolhido
+  referencias:
+  - canal: Deivison Pedroza (814 mil views)
+    titulo: Só você pode escolher o seu futuro
+    abertura: (só título)
+    gatilho: responsabilidade na mão da pessoa
+  - canal: Diego Menin (158 mil views)
+    titulo: Sua vida depende das suas escolhas
+    abertura: (só título)
+    gatilho: afirmação direta sobre a vida da pessoa
+  - canal: Mariana Santos (1,4 mi views)
+    titulo: Me dê 20 minutos e eu te vicio em disciplina em 2027
+    abertura: (só título)
+    gatilho: promessa com prazo + ano
+  fontes:
+  - nome: visão do Nei Maldaner, 01/01/2027
+    trecho: as escolhas de cada um, mas tem de ser consciente
+marca: INEMA · SUAS ESCOLHAS 2027
+selo: ESCOLHA CONSCIENTE
+fonte: <b>Visão do Nei Maldaner</b> · exemplos para pensar
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: escritório pequeno de noite: o dono de costas segurando com os dois braços uma pilha de pastas e caixas que cresce até
+    o teto e racha a mesa, luz vermelha da rua entrando pela persiana; sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  dois mil e vinte e sete: '2027'
+  Dois mil e vinte e sete: '2027'
+  quarenta anos: 40 anos
+partes:
+- etapa: gancho
+  fala: Você não precisa crescer em dois mil e vinte e sete! Todo mundo manda crescer, mas eu acho que a escolha é sua, e tem que ser consciente.
+  prende: contradiz o que a pessoa faz ou diz hoje, com a posição do Nei logo atrás
+- etapa: medo
+  fala: 'Tem dono de negócio correndo atrás de um tamanho que nem queria. E não é falta de ambição: é que ninguém perguntou que vida você quer.'
+  prende: ela se reconhece na cena e é absolvida
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: uma esteira de academia instalada dentro de um escritório, um homem de camisa social correndo nela de costas sem sair
+    do lugar, luz vermelha #ff2a1f; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: tamanho
+    k: SEM ESCOLHER
+    borda: red
+    titulo: CORRENDO PRA ONDE?
+- etapa: desejo
+  fala: Então coloca lado a lado. Ficar pequeno pede dizer não, e te dá controle. Crescer pede equipe e dinheiro, e te dá alcance. Construir um sistema pede aprender, e tira de você trabalho repetido.
+  prende: 'as três opções lado a lado: ela procura a sua'
+  diagrama:
+    forma: colunas
+    titulo: LADO A LADO
+    nos:
+    - de: pequeno
+      ic: 🏠
+      txt: Ficar pequeno
+      pede: dizer não
+      da: controle
+    - de: crescer
+      ic: 📈
+      txt: Crescer
+      pede: equipe e dinheiro
+      da: alcance
+    - de: construir
+      ic: 🛠️
+      txt: Montar um sistema
+      pede: aprender
+      da: menos trabalho repetido
+      cor: vd
+- etapa: facilidade
+  fala: As três servem. O que cansa é querer tudo junto, igual carro de pisca-alerta ligado no cruzamento.
+  prende: nenhuma opção é errada, e uma comparação que todo mundo já viveu
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um carro parado de noite no meio de um cruzamento vazio, visto de trás, as duas luzes de alerta acesas, ruas indo
+    para todos os lados; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: pisca-alerta
+    k: NENHUMA É ERRADA
+    borda: am
+    titulo: PARADO NO CRUZAMENTO
+- etapa: descoberta
+  fala: Quer construir? Pega um orçamento, aprende a montar com inteligência artificial e pratica toda semana. Só confere antes de mandar.
+  prende: um começo pequeno, que cabe na semana
+  diagrama:
+    forma: fluxo
+    titulo: APRENDA E PRATIQUE
+    nos:
+    - de: orçamento
+      ic: 🧾
+      txt: 1 orçamento
+      sub: o que você já faz
+    - de: pratica
+      ic: 🔁
+      txt: Pratique
+      sub: toda semana
+    - de: confere
+      ic: ✅
+      txt: Confira
+      sub: antes de mandar
+      cor: vd
+- etapa: beneficio
+  fala: Negócio bom não é o maior. É o que cabe na vida que você escolheu.
+  prende: a máxima que a pessoa repete
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um dono de loja pequena de costas fechando a porta de aço ainda com sol, a rua dourada à frente, luz amarela quente;
+    o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: cabe
+    k: CONSISTÊNCIA
+    borda: vd
+    titulo: CABE NA SUA VIDA
+- etapa: comentario
+  fala: É isso que a gente espera pra esse ano. Toda semana tem kit novo, grátis, no inema ponto club. E você, quer mais clientes ou mais tempo?
+  prende: comunidade e uma pergunta pessoal de uma linha
+  print:
+    url: https://inema.club
+    selo: conteúdo novo toda semana, grátis
+cta:
+  de: E
+  a: MAIS CLIENTES OU MAIS TEMPO? 👇
+  b: grátis no inema.club
+  comentario: mais tempo, sem dúvida ⏳
+club: Suas escolhas 2027
+cores:
+  '2027': '#FACC15'
+  construir: '#FACC15'
+  escolher: '#FACC15'
+  pratica: '#FACC15'
+publicar:
+  fila: lives12
+  titulo: 'Seu negócio não precisa crescer em 2027 #shorts'
+  contexto: 'Short do INEMA.CLUB com o Nei Maldaner em primeira pessoa. Público: profissional liberal ou dono de pequeno negócio, sem tempo, que usa o chat de IA às vezes e não programa. Tema: profissional
+    e dono de negócio: escolher o tamanho. Mensagem: o futuro depende das escolhas de cada um, feitas com consciência; as opções aparecem lado a lado, nenhuma é errada; depois é consistência, e quem quer
+    construir começa a aprender e praticar. É a visão do Nei, sem promessa de renda ou emprego. Título e descrição próprios deste público. Conteúdo aberto: https://inema.club. Pergunta do fecho: MAIS CLIENTES
+    OU MAIS TEMPO?'
+ritmo:
+  cauda: 2.5

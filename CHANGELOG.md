@@ -1,3 +1,7 @@
+## 1.15.10 — 01/01/2027
+
+Diagrama com `forma: colunas`: 2 ou 3 opções lado a lado, cada nó com `txt`, `pede` e `da`; as colunas entram apagadas e acendem na palavra falada. Nasceu no "Suas escolhas 2027" (Nei: "mostra as opções lado a lado"), quando o crítico apontou que o hub não mostra isso. As outras formas não mudam.
+
 ## 1.14.10 — 20/12/2026
 
 Cota diária do estúdio HeyGen (Nei, 20/12/2026). `heygen/heygen-studio.mjs` importa o controle único `~/projetos/explicavideos/engine/heygen-cota.mjs`, o mesmo do explicavideos: com um bloqueio de cota aberto (`~/.cache/inemaccbot/heygen-cota.json`) o robô sai com código 5 sem abrir o navegador; se o Gerar voltar 429 (`text_draft.generate`) com a página no editor, sai com código 5 e chama o vigia `wifi/scripts/heygen-cota-confere.py --bloqueio`, que avisa 🟥 no v3, testa a cada 30 min e registra a retomada no `continua`. O `avatar_enviar` mostra a falha como cota, não como "sessão caiu". Teste sem gastar: `HEYGEN_SIMULA_COTA=1`.

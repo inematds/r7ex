@@ -1,0 +1,157 @@
+slug: suas-escolhas-2027-lives11
+tema: 'Suas escolhas 2027 · jovens: escolher o próprio futuro'
+pedido: 'Nei, 01/01/2027, v3: "quero um projeto falando de futuro com visão que as escolhas são de cada um, mas tem de ser consciente, e aí mostra as opções lado a lado; que no final você tem que ter consistência
+  do que você quer nessa vida, e se você quer ser alguém que constrói alguma coisa tem que começar a aprender, praticar. E é isso que o INEMA.CLUB espera para 2027"'
+plano:
+  pessoa: jovem escolhendo estudo ou primeiro trabalho, que passa horas no celular; usa IA de vez em quando
+  quer: escolher o próprio caminho sem ser levado
+  gancho: 'acusacao: Você tá deixando um aplicativo escolher o seu futuro! Eu acho que a escolha é de cada um, mas tem que ser consciente.'
+  nota: 8
+  destino: https://inema.club
+  fatos:
+  - 'opinião do Nei (pedido de 01/01/2027): as escolhas são de cada um, têm de ser conscientes; consistência; quem quer construir começa a aprender e praticar'
+  - as opções e o que cada uma pede ou dá são exemplos para pensar, não estatística
+  - 'inema.club: conteúdo aberto e gratuito'
+  posicao: 'As escolhas são de cada um, mas têm de ser conscientes. Depois é consistência: quem quer construir tem que começar a aprender e praticar.'
+gancho:
+  tipo: acusacao
+  publico_ja_sabe: nao
+  manchete: UM APLICATIVO TÁ ESCOLHENDO O SEU FUTURO
+  destaque: APLICATIVO
+  objeto: um celular gigante com uma mão saindo da tela e puxando a pessoa pela camiseta
+  prova:
+    parte: 1
+    de: aplicativo
+  absolvicao: não é culpa sua
+  entrega: três caminhos lado a lado, o que cada um pede e dá, e como começar o escolhido
+  referencias:
+  - canal: Deivison Pedroza (814 mil views)
+    titulo: Só você pode escolher o seu futuro
+    abertura: (só título)
+    gatilho: responsabilidade na mão da pessoa
+  - canal: Diego Menin (158 mil views)
+    titulo: Sua vida depende das suas escolhas
+    abertura: (só título)
+    gatilho: afirmação direta sobre a vida da pessoa
+  - canal: Mariana Santos (1,4 mi views)
+    titulo: Me dê 20 minutos e eu te vicio em disciplina em 2027
+    abertura: (só título)
+    gatilho: promessa com prazo + ano
+  fontes:
+  - nome: visão do Nei Maldaner, 01/01/2027
+    trecho: as escolhas de cada um, mas tem de ser consciente
+marca: INEMA · SUAS ESCOLHAS 2027
+selo: ESCOLHA CONSCIENTE
+fonte: <b>Visão do Nei Maldaner</b> · exemplos para pensar
+abertura:
+  cor: amarelo
+  layout: cheia
+  cena: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: quarto de adolescente de noite: um jovem de costas na cama, puxado pela camiseta por uma mão que sai da tela vermelha
+    do celular; mochila e cadernos caídos no chão; sem outras letras além do título'
+trocas:
+  inema ponto club: inema.club
+  dois mil e vinte e sete: '2027'
+  Dois mil e vinte e sete: '2027'
+  quarenta anos: 40 anos
+partes:
+- etapa: gancho
+  fala: Você tá deixando um aplicativo escolher o seu futuro! Eu acho que a escolha é de cada um, mas tem que ser consciente.
+  prende: contradiz o que a pessoa faz ou diz hoje, com a posição do Nei logo atrás
+- etapa: medo
+  fala: 'Você rola a tela, e daqui a pouco quer a profissão e a vida que viu ali. E olha, não é culpa sua: ninguém parou pra te mostrar as opções.'
+  prende: ela se reconhece na cena e é absolvida
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um jovem de costas no banco de um ônibus à noite, rolando o celular, a luz vermelha #ff2a1f da tela no vidro da janela,
+    apostila fechada no colo; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: profissão
+    k: SEM ESCOLHER
+    borda: red
+    titulo: QUEM ESCOLHEU ISSO?
+- etapa: desejo
+  fala: Então coloca lado a lado. Estudar pede anos e te dá base. Trabalhar pede horário e te dá renda. Criar uma coisa sua pede paciência, não tem garantia, mas você aprende fazendo.
+  prende: 'as três opções lado a lado: ela procura a sua'
+  diagrama:
+    forma: colunas
+    titulo: LADO A LADO
+    nos:
+    - de: estudar
+      ic: 🎓
+      txt: Estudar
+      pede: anos
+      da: base
+    - de: trabalhar
+      ic: 💼
+      txt: Trabalhar
+      pede: horário
+      da: renda
+    - de: criar
+      ic: 🛠️
+      txt: Criar algo seu
+      pede: paciência
+      da: prática, sem garantia
+      cor: vd
+- etapa: facilidade
+  fala: 'Nenhuma é errada, e dá até pra misturar. É igual mochila de viagem: não cabe tudo, você escolhe.'
+  prende: nenhuma opção é errada, e uma comparação que todo mundo já viveu
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: uma mochila de viagem aberta em cima da cama, cheia demais, com roupas e objetos sobrando em volta e uma mão escolhendo
+    uma única peça; o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: mochila
+    k: NENHUMA É ERRADA
+    borda: am
+    titulo: NÃO CABE TUDO
+- etapa: descoberta
+  fala: 'Escolheu? Então testa pequeno: aprende o básico, pratica um mês e vê se você ainda quer.'
+  prende: um começo pequeno, que cabe na semana
+  diagrama:
+    forma: fluxo
+    titulo: APRENDA E PRATIQUE
+    nos:
+    - de: aprende
+      ic: 📖
+      txt: Aprenda o básico
+      sub: sem pressa
+    - de: pratica
+      ic: 🛠️
+      txt: Pratique 1 mês
+      sub: um pouco por vez
+    - de: quer
+      ic: 🧭
+      txt: Ainda quer?
+      sub: siga ou troque
+      cor: vd
+- etapa: beneficio
+  fala: O futuro não chega pronto. Ele vai ficando com a cara do que você repete.
+  prende: a máxima que a pessoa repete
+  imagem: 'quadro de filme, lugar real do Brasil, luz da própria cena, ninguém posando: um jovem de costas abrindo uma trilha no mato alto ao amanhecer, o caminho já aberto atrás dele, luz amarela quente;
+    o assunto ENORME na metade de cima; metade de baixo escura e vazia; sem texto e sem rosto reconhecível'
+  painel:
+    de: repete
+    k: CONSISTÊNCIA
+    borda: vd
+    titulo: O QUE VOCÊ REPETE
+- etapa: comentario
+  fala: 'Quer construir? Aprende e pratica: é o que a gente espera pra dois mil e vinte e sete. Toda semana tem kit novo, grátis, no inema ponto club. E você, o que escolheria se ninguém tivesse olhando?'
+  prende: comunidade e uma pergunta pessoal de uma linha
+  print:
+    url: https://inema.club
+    selo: conteúdo novo toda semana, grátis
+cta:
+  de: E
+  a: O QUE VOCÊ ESCOLHERIA? 👇
+  b: grátis no inema.club
+  comentario: eu faria música, sem medo 🎸
+club: Suas escolhas 2027
+cores:
+  '2027': '#FACC15'
+  construir: '#FACC15'
+  escolher: '#FACC15'
+  pratica: '#FACC15'
+publicar:
+  fila: lives11
+  titulo: 'Um aplicativo tá escolhendo o seu futuro #shorts'
+  contexto: 'Short do INEMA.CLUB com o Nei Maldaner em primeira pessoa. Público: jovem escolhendo estudo ou primeiro trabalho, que passa horas no celular; usa IA de vez em quando. Tema: jovens: escolher
+    o próprio futuro. Mensagem: o futuro depende das escolhas de cada um, feitas com consciência; as opções aparecem lado a lado, nenhuma é errada; depois é consistência, e quem quer construir começa a
+    aprender e praticar. É a visão do Nei, sem promessa de renda ou emprego. Título e descrição próprios deste público. Conteúdo aberto: https://inema.club. Pergunta do fecho: O QUE VOCÊ ESCOLHERIA?'
+ritmo:
+  cauda: 2.5
